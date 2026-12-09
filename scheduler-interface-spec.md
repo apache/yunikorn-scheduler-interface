@@ -682,15 +682,16 @@ const (
 	GroupAnnotation = "annotation/"
 
 	// Keys
-	KeyPodName         = "podName"
-	KeyNamespace       = "namespace"
-	KeyRequiredNode    = "requiredNode"
+	KeyPodName      = "podName"
+	KeyNamespace    = "namespace"
+	KeyRequiredNode = "requiredNode"
 
 	// Pods
-        CreationTime     = "creationTime"
-        Foreign          = "foreign"
-        AllocTypeStatic  = "static"
-        AllocTypeDefault = "default"
+	CreationTime            = "creationTime"
+	Foreign                 = "foreign"
+	AllocTypeStatic         = "static"
+	AllocTypeDefault        = "default"
+	AllocTypeNonPreemptable = "non-preemptable"
 )
 ```
 

@@ -54,10 +54,11 @@ const (
 	KeyRequiredNode = "requiredNode"
 
 	// Pods
-	CreationTime     = "creationTime"
-	Foreign          = "foreign"
-	AllocTypeStatic  = "static"
-	AllocTypeDefault = "default"
+	CreationTime            = "creationTime"
+	Foreign                 = "foreign"
+	AllocTypeStatic         = "static"
+	AllocTypeDefault        = "default"
+	AllocTypeNonPreemptable = "non-preemptable"
 )
 
 // Constants for Core and Shim
