@@ -37,7 +37,7 @@ export GO111MODULE
 
 # Only set PROTOC_VER if it has an empty value.
 ifeq (,$(strip $(PROTOC_VER)))
-PROTOC_VER := 36.0
+PROTOC_VER := 36.2
 endif
 
 # Only set PROTOC_GEN_GO_GRPC_VER if it has an empty value.
